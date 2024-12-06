@@ -10,3 +10,7 @@ Features/Requirements:
 * Time limit and pickups
 * Goomba-based enemies
 * (Optional) Puzzle that needs to be solved at the end
+
+Initial Concept Design
+* A quick sketch I made to show how the parkour system could be implmented
+![Quick Sketch](https://github.com/user-attachments/assets/b296c96b-eb13-40c0-bf67-40d7ba03812c)
