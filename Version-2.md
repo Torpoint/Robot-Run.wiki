@@ -7,6 +7,8 @@ The placeholder blocks are replaced with our own created assets
 
 The area is explanded and now includes a ceiling, a background, some basic jumps, and an enclosure for a future enemy
 
+The player sprite also no longer falls over
+
 
 During testing, one of the jumps was found to be impossible and had to be corrected
 
